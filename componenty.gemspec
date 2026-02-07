@@ -8,8 +8,8 @@ Gem::Specification.new do |spec|
   spec.authors = ["Lavenda Software"]
   spec.email = ["lavenda@lavenda.com.br"]
 
-  spec.summary = "A Ruby gem implementing the Ports and Adapters pattern for third-party integrations."
-  spec.description = "Componenty is a gem that uses the Ports and Adapters pattern to access third-party applications, providing a decoupled architecture for Ruby integrations."
+  spec.summary = "Encapsulate components using Phlex."
+  spec.description = "This gem encapsulates components using phlex-rails."
   spec.homepage = "https://github.com/LavendaSoftware/componenty"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 3.2.0"

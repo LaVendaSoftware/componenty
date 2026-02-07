@@ -1,6 +1,6 @@
 # Componenty
 
-Componenty is a gem that uses the Ports and Adapters pattern to access third-party applications, providing a decoupled architecture for Ruby integrations.
+Componenty is a gem that encapsulates components using Phlex.
 
 ## Installation
 
